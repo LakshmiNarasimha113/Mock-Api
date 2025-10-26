@@ -47,18 +47,18 @@ This project is built using **HTML, CSS, and JavaScript**, with **localStorage**
 ## Screenshots
 
 ### Login Page
-![Login Page](images/login.png)
+![Login Page](images/login.PNG)
 
 ### Dashboard
-![Dashboard](images/dashboard.png)
+![Dashboard](images/dashboard.PNG)
 
 ### Data Popup
-![Popup](images/data.png)
+![Popup](images/data.PNG)
 
 ### Endpoint_URL
-![Endpoint_URL](images/endpoint_url.png)
+![Endpoint_URL](images/endpoint_url.PNG)
 
 ### Resource
-![resource](images/resource.png)
+![resource](images/resource.PNG)
 
 
