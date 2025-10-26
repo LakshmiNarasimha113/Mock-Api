@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - MockAPI</title>
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">MockAPI</div>
+    <div style="display:flex; align-items:center; gap:10px;">
+  <div class="user-info" id="user-name"></div>
+  <button id="new-project-btn">+ New Project</button>
+  <button id="logout-btn" style="background:#dc3545;">Logout</button>
+</div>
+
+  </nav>
+
+  <section class="dashboard">
+    <h2>Your Projects</h2>
+    <div id="projects-container" class="projects-container"></div>
+    <p id="no-projects-msg" style="display:none; font-size:1.2rem; color:#555;">There are no projects yet.</p>
+  </section>
+
+  
+  <div id="project-modal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h3>Create New Project</h3>
+      <input type="text" id="project-name" placeholder="Project Name" required>
+      <input type="text" id="api-prefix" placeholder="API Prefix" required>
+      <button id="create-project-btn">Create Project</button>
+    </div>
+  </div>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>

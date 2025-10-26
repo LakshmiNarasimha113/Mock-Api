@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - MockAPI Clone</title>
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/login.css">
+</head>
+<body>
+  <div class="container">
+    <div class="form-container">
+      <h2 id="form-title">Login</h2>
+      
+      
+      <form id="login-form">
+        <input type="email" id="login-email" placeholder="Email" required>
+        <input type="password" id="login-password" placeholder="Password" required>
+        <button type="submit">Login</button>
+        <p>Not a member? <span id="toggle-to-signup">Sign Up</span></p>
+      </form>
+
+    
+      <form id="signup-form" style="display: none;">
+        <input type="text" id="signup-name" placeholder="Full Name" required>
+        <input type="email" id="signup-email" placeholder="Email" required>
+        <input type="password" id="signup-password" placeholder="Password" required>
+        <button type="submit">Sign Up</button>
+        <p>Already a member? <span id="toggle-to-login">Login</span></p>
+      </form>
+
+    </div>
+  </div>
+
+  <script src="login.js"></script>
+</body>
+</html>

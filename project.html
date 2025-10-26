@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project - MockAPI </title>
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/project.css">
+  <style>
+    body{font-family:"Poppins",sans-serif; background:#f7f9fc; margin:0; color:#333;}
+    .navbar{display:flex; justify-content:space-between; align-items:center; background:#fff; padding:10px 20px; box-shadow:0 1px 5px rgba(0,0,0,0.1);}
+    .navbar .logo{font-weight:bold; font-size:1.2rem;}
+    .navbar button{padding:8px 12px; border:none; border-radius:5px; background:#007bff; color:#fff; cursor:pointer;}
+    .resources-container, #api-endpoints-container{margin-top:20px;}
+    .modal{display:none; position:fixed; z-index:1000; left:0; top:0; width:100%; height:100%; overflow:auto; background:rgba(0,0,0,0.4);}
+    .modal-content{background:#fff; margin:10% auto; padding:20px; border-radius:8px; width:400px; position:relative;}
+    .modal-content h3{margin-top:0;}
+    .modal-content .close{position:absolute; right:10px; top:10px; font-size:20px; cursor:pointer;}
+    input, select{padding:6px; margin-right:5px;}
+    .field-row input{width:50%;}
+    .field-row select{width:40%;}
+    button{cursor:pointer;}
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">MockAPI</div>
+    <button id="create-resource-btn">+ Create Resource</button>
+  </nav>
+
+  <section class="project-page">
+    
+    <h1 id="project-title" style="text-align:center; margin-top:20px;"></h1>
+
+  
+    <div id="resources-container" class="resources-container" style="display:flex; flex-direction:column; align-items:center; gap:15px;"></div>
+    <p id="no-resources-msg" style="display:none; font-size:1.2rem; color:#555; text-align:center;">No resources yet.</p>
+
+  
+    <h3 style="margin-top:40px; text-align:center;">API Endpoints</h3>
+    <div id="api-endpoints-container" style="display:flex; flex-wrap:wrap; justify-content:center; gap:15px;"></div>
+  </section>
+
+
+  <div id="resource-modal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h3 id="modal-title">Create New Resource</h3>
+      <input type="text" id="resource-name" placeholder="Resource Name" required>
+      <div id="fields-container"></div>
+      <button id="add-field-btn">+ Add Field</button>
+      <div style="margin-top:15px;">
+        <button id="create-resource-final-btn">Save Resource</button>
+        <button id="delete-resource-btn" style="background:red; color:white; display:none;">Delete Resource</button>
+      </div>
+    </div>
+  </div>
+
+ 
+  <div id="data-modal" class="modal">
+    <div class="modal-content">
+      <span class="close-data">&times;</span>
+      <h3 id="data-modal-title">Generate Fake Data</h3>
+      <div id="data-input-container">
+        <label>How many fake records?</label>
+        <input type="number" id="num-records" min="1" value="5">
+        <button id="generate-data-btn">Generate</button>
+      </div>
+      <div id="fake-data-table" style="margin-top:15px; overflow-x:auto;"></div>
+    </div>
+  </div>
+  
+<div id="dataModal" class="modal">
+  <div class="modal-content">
+    <span class="close-data">&times;</span>
+    <h3>Generate Fake Data</h3>
+    <input type="number" id="data-count" placeholder="Enter number of records">
+    <button id="generate-data">Generate</button>
+    <pre id="data-output" style="background:#f4f4f4;padding:10px;margin-top:15px;border-radius:8px;max-height:250px;overflow:auto;"></pre>
+  </div>
+</div>
+
+
+  <script src="project.js"></script>
+</body>
+</html>

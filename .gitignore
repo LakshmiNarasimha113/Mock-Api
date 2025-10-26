@@ -1,0 +1,16 @@
+# Node / system files
+node_modules/
+.DS_Store
+Thumbs.db
+
+# Editor / IDE files
+.vscode/
+*.suo
+*.ntvs*
+*.log
+*.idea/
+
+# Temporary / build files
+*.tmp
+*.swp
+*.bak
